@@ -14,7 +14,7 @@ Then you will need to write 2 files: and header and a  source code file.
 ## lib.h
 ```cpp
 #pragma once
-#define DLL_EXPORT __declspec(dllexport)`
+#define DLL_EXPORT __declspec(dllexport)
 
 extern "C"
 {
