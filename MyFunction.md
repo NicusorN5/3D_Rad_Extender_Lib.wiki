@@ -13,5 +13,5 @@ void DLLEXPORT MyFunction(float *args)
 }
 ```
 
-#Notes
+# Notes
 This function is used as a basic example and is it not meant for 'serious' usage.
