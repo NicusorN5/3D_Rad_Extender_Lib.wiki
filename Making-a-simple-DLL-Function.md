@@ -27,7 +27,7 @@ extern "C"
 ```cpp
 #include "lib.h"
 
-void DLL_EXPORT MyFunction(float * args)
+void DLL_EXPORT MyFunction(float *args)
 {
    args[2] = args[0] + args[1];
 }
