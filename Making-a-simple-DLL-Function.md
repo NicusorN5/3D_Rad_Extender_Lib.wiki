@@ -46,7 +46,7 @@ void iDllArraySet(int,float);
 float iDLLArrayGet(int);
 ```
 
-##3D Rad Script
+## 3D Rad Script
 **NOTE: This is taken from the second commit of this repository**
 ```cpp
 ///This project is made to demonstrate how to call a library function for
@@ -92,8 +92,9 @@ void Main() ///Main function
       iObjectTextSet(TEXT_OBJ,Text); //Print the text.
       iScriptStop(); //The job is done, so what? Stop the script.
     }
-}```
+}
+```
 
-# Next steps
+# Next Steps
 
 You may consider making more advanced functions, like showing a Message Box, writing/reading a file, opening a file, executing a batch command, etc.
