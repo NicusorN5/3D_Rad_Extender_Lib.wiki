@@ -51,5 +51,7 @@ void DLLEXPORT MSGBOX(float *args)
 
 # Notes
 1.) The strings lenghts are a maximum of 254 characters (255th character is \0 ).
+
 2.) The message flag is : MB_OK + MB_ICONINFORMATION , so there will be an information icon and a ok button.
+
 3.) Parameters from a specific point of view are string,string, but because of 3D Rad's limitation there's only a float* as a parameter.
