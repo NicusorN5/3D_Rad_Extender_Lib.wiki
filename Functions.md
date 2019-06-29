@@ -8,6 +8,6 @@ This is a list of all functions avalable from this library.
 * [MyFunction](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MyFunction)
 * [MSGBOX](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MSGBOX)
 
-#Internal functions
+# Internal functions
 
 * [ShowMessageBoxFlags](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMessageBoxFlags)
