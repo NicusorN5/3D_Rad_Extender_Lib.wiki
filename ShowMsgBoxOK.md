@@ -1,4 +1,4 @@
-#Behiavour
+# Behiavour
 Shows a message box with an OK button and no icon.
 
 # Definition
