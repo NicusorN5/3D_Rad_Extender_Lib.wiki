@@ -8,8 +8,11 @@ This is a list of all functions avalable from this library.
 * [MyFunction](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MyFunction)
 * [MSGBOX](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MSGBOX)
 * [ShowMsgBoxOK](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxOK)
-* [ShowMsgBoxOK](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxOK)
-* [ShowMsgBoxOK](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxOK)
+* [ShowMsgBoxOKInform](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxOKInform)
+* [ShowMsgBoxOKWarn](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxOKWarn)
+* [ShowMsgBoxYesNo](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxYesNo)
+* [ShowMsgBoxYesNoCancel](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxYesNoCancel)
+* [ShowMsgBoxRetryCancel](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMsgBoxRetryCancel)
 
 # Internal functions
 
