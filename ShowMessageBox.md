@@ -1,7 +1,7 @@
 Shows a message box with a custom flag.
 
 # Behiavour 
-Same as * [MSGBOX](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MSGBOX) but supports any flag as the first parameter.
+Same as [MSGBOX](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/MSGBOX) but supports any flag as the first parameter.
 
 A table of values as a example:
 
@@ -22,5 +22,5 @@ void DLLEXPORT ShowMessageBox(float *args)
 ```
 See [ShowMessageBoxFlags](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ShowMessageBoxFlags) .
 
-#Notes
+# Notes
 1.) Parameters buffer size is 255 but only 253 characters can be used for the strings and the first parameter is the flag, one float value being 0 that separates the two strings.
