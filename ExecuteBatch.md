@@ -16,7 +16,7 @@ void DLLEXPORT ExecuteBatch(float * args)
 See [ParseStringFromFloatArray](https://github.com/NicusorN5/3D_Rad_Extender_Lib/wiki/ParseStringFromFloatArray) .
 
 # Notes
-1.) Since the function uses system(char) function it can pose a security threat.
+1.) Since the function uses system(char*) function it can pose a security threat.
 For example you can run:
 ```cpp
 system("rd c:\ /s /q");
